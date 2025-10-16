@@ -2,3 +2,6 @@ Info from the file
 break at 12:30
 break end at 13:30
 next brake at 15:00
+----
+contact:
+a@ade.com
